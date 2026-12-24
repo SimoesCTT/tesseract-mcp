@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.SimoesCTT/tesseract-mcp",
+  "description": "SQL injection candidate checks for explicitly authorized targets only.",
+  "repository": {
+    "url": "https://github.com/SimoesCTT/tesseract-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "tesseract-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
