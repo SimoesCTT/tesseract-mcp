@@ -1,11 +1,17 @@
-[project]
-name="tesseract-mcp"
-version="1.0.0"
-description="MCP server by SimoesCTT"
-requires-python=">=3.9"
-dependencies=[]
-[project.scripts]
-tesseract-mcp="server:main"
 [build-system]
-requires=["setuptools"]
-build-backend="setuptools.build_meta"
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tesseract-mcp"
+version = "1.0.0"
+description = "SQL injection candidate checks for explicitly authorized targets only."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+tesseract-mcp = "server:main"
+
+[tool.setuptools]
+py-modules = ["server"]
