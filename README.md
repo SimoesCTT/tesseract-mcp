@@ -1,3 +1,5 @@
+<!-- mcp-name: io.github.SimoesCTT/tesseract-mcp -->
+
 # Tesseract MCP
 
 MCP server: SQL-injection candidate verification for **explicitly authorized targets only**.
