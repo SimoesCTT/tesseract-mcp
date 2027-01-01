@@ -14,4 +14,4 @@ By Americo Simoes / OLYSSIPO.
 
 This MCP wrapper tracks **Tesseract CTT 0.6.4** (54 tests). Free tools: `analyze_url` (no requests sent) and `sqli_probe` for **explicitly authorized targets only** — `authorize_host` must exactly match the URL host, findings are candidates for manual validation, never proof.
 
-Install: `pip install tesseract-mcp` or `uvx tesseract-mcp` (PyPI), or run `python3 server.py` from a clone. Stdio MCP, zero dependencies.
+Install: run `python3 server.py` from a clone today; the PyPI package (`pip install tesseract-mcp`) is prepared and pending upload. Stdio MCP, zero dependencies.
