@@ -9,3 +9,9 @@ Free tier: `analyze_url`, `sqli_probe` (host authorization required). Pro US$19/
 Run: `python3 server.py` (stdio MCP).
 
 By Americo Simoes / OLYSSIPO.
+
+## Current original
+
+This MCP wrapper tracks **Tesseract CTT 0.6.4** (54 tests). Free tools: `analyze_url` (no requests sent) and `sqli_probe` for **explicitly authorized targets only** — `authorize_host` must exactly match the URL host, findings are candidates for manual validation, never proof.
+
+Install: `pip install tesseract-mcp` or `uvx tesseract-mcp` (PyPI), or run `python3 server.py` from a clone. Stdio MCP, zero dependencies.
