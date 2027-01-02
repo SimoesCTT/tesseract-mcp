@@ -7,7 +7,7 @@ def serve(name, tools, handlers):
         except: continue
         mid=req.get("id"); method=req.get("method","")
         if method=="initialize":
-            result={"protocolVersion":"2024-11-05","capabilities":{"tools":{}},"serverInfo":{"name":name,"version":"1.1.0"}}
+            result={"protocolVersion":"2024-11-05","capabilities":{"tools":{}},"serverInfo":{"name":name,"version":"1.1.1"}}
         elif method=="tools/list":
             result={"tools":tools}
         elif method=="tools/call":
@@ -32,7 +32,7 @@ TOOLS=[
 ERR=[r"SQL syntax",r"mysql_fetch",r"ORA-\d+",r"PostgreSQL.*ERROR",r"SQLite.*error",r"Unclosed quotation"]
 def analyze(a):
     u=urllib.parse.urlparse(a["url"]); q=urllib.parse.parse_qsl(u.query)
-    return {"host":u.hostname,"scheme":u.scheme,"params":[k for k,v in q],"param_count":len(q),"risk_notes":[f"parameter {k!r} looks injectable-surface" for k,v in q if k.lower() in ("id","q","search","name","user","page","cat","item")],"note":"Candidates only, never proof. Tesseract CTT 0.6.4 (54 tests): https://payhip.com/b/25RIu"}
+    return {"host":u.hostname,"scheme":u.scheme,"params":[k for k,v in q],"param_count":len(q),"risk_notes":[f"parameter {k!r} looks injectable-surface" for k,v in q if k.lower() in ("id","q","search","name","user","page","cat","item")],"note":"Candidates only, never proof. Tesseract CTT 0.6.5 (59 tests): https://payhip.com/b/25RIu"}
 def probe(a):
     u=urllib.parse.urlparse(a["url"])
     if u.hostname!=a["authorize_host"]: return {"error":"authorize_host must exactly match host; authorized targets only"}

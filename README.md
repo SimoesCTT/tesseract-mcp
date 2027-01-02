@@ -12,6 +12,6 @@ By Americo Simoes / OLYSSIPO.
 
 ## Current original
 
-This MCP wrapper tracks **Tesseract CTT 0.6.4** (54 tests). Free tools: `analyze_url` (no requests sent) and `sqli_probe` for **explicitly authorized targets only** — `authorize_host` must exactly match the URL host, findings are candidates for manual validation, never proof.
+This MCP wrapper tracks **Tesseract CTT 0.6.5** (59 tests), whose form discovery now ignores commented-out, script/style-embedded, and `<template>` forms and controls spelled inside a textarea's literal-text value. Free tools: `analyze_url` (no requests sent) and `sqli_probe` for **explicitly authorized targets only** — `authorize_host` must exactly match the URL host, findings are candidates for manual validation, never proof.
 
-Install: `pip install tesseract-mcp` (PyPI, version 1.1.0), or run `python3 server.py` from a clone. Stdio MCP, zero dependencies.
+Install: `pip install tesseract-mcp` (PyPI, version 1.1.1), or run `python3 server.py` from a clone. Stdio MCP, zero dependencies.
